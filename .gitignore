@@ -1,0 +1,21 @@
+# Binaries
+todo
+*.exe
+*.out
+*.dll
+
+# Go build cache
+*.test
+*.log
+
+# Vendor
+/vendor/
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+
+# OS junk
+.DS_Store
+Thumbs.db
